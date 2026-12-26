@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Moiz Ali, AI &amp; Automation Engineer</title>
+    <meta name="theme-color" content="#ffcb3d" />
+    <meta
+      name="description"
+      content="A red ball rolls through three toy worlds as you scroll. A scroll-driven marble machine built with Three.js."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Moiz Ali, AI &amp; Automation Engineer" />
+    <meta property="og:description" content="A red ball rolls through three toy worlds as you scroll." />
+    <!-- Social sites need a full URL here. Add the domain in front when the page is deployed. -->
+    <meta property="og:image" content="/social.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Moiz in thick blue letters on yellow, with a red ball squashing the letter o."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin />
+  </head>
+  <body>
+    <canvas id="machine" aria-hidden="true"></canvas>
+    <nav aria-label="Contact">
+      <a href="mailto:moizpriv47@gmail.com">Email</a><a href="https://www.linkedin.com/in/automoiz">LinkedIn</a
+      ><a href="https://github.com/moizali-devs">GitHub</a>
+    </nav>
+    <main>
+      <section class="world" id="s-intake">
+        <div class="beat" id="intake">
+          <h1>Moiz Ali</h1>
+          <p class="role">AI &amp; Automation Engineer</p>
+          <p>If it removes a manual step from something that matters, I build it.</p>
+          <p class="cue">Scroll to let the ball go.</p>
+        </div>
+      </section>
+      <section class="world" id="s-platform">
+        <div class="beat" id="platform">
+          <h2>136 live workflows</h2>
+          <p>
+            A customer replies. The message finds its own way, and nobody has to press a button.
+            <span class="date">Counted November 2026.</span>
+          </p>
+        </div>
+      </section>
+      <section class="world" id="s-databank">
+        <div class="beat" id="databank">
+          <h2><span id="count">393,836</span> companies</h2>
+          <p>
+            Every new record lands in the right bin. The databank held 29,184 companies in June 2026 and 393,836 in
+            November.
+          </p>
+        </div>
+      </section>
+    </main>
+    <div id="scroll" aria-hidden="true"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

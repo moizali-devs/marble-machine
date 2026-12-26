@@ -1,0 +1,24 @@
+{
+  "name": "marble-machine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A scroll-driven 3D marble machine: a red ball rolls through three toy worlds as you scroll. Built with Three.js.",
+  "author": "Moiz Ali",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "node tools/check.mjs",
+    "perf": "node tools/perf.mjs",
+    "stills": "node tools/stills.mjs",
+    "readme-images": "node tools/readme-images.mjs"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.6"
+  }
+}

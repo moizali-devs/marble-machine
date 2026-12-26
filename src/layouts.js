@@ -1,0 +1,102 @@
+// Framing and dimensions for wide and tall screens. The machine is the same; the name, the camera and the pace differ.
+export const WIDE = {
+  key: 'wide',
+  E: 6,
+  mix: 0.5,
+  ali: 0.5,
+  row2: -5.45,
+  aliX: 0,
+  depth: 1.5,
+  track: 0.08,
+  hop: 0.75,
+  funnelDx: 2.95,
+  lead: 2.0,
+  drop: 8.2,
+  entry: 8.6,
+  drop2T: 0.62,
+  pipeY: 5.5,
+  baseAspect: 1.6,
+  scroll: 12,
+  heroGears: (P, m) => [
+    { n: 16, x: P.xl - 0.6, y: P.Ry - 3.4, mat: m.pink, z: -2.4 },
+    { n: 10, on: 0, dir: 14, mat: m.cream, z: -2.4 },
+  ],
+  keys: (P) => {
+    const { ev, W, D, F } = P,
+      c = { k: 0, ox: 0, oy: 0 };
+    return [
+      { t: 0, ...c, ax: 0.75, ay: -0.75, H: 13.6, yaw: -7, pitch: 4 },
+      { t: ev.i, ...c, ax: 0.75, ay: 0.5, H: 14.6, yaw: -6, pitch: 4 },
+      { t: ev.z, ...c, ax: 1.2, ay: 0.15, H: 14.2, yaw: -4, pitch: 5 },
+      { t: ev.funnel + 0.5, ...c, ax: F.x - 4.4, ay: -0.9, H: 11.2, yaw: 6, pitch: 12 },
+      { t: ev.bend + 0.9, k: 1, ax: F.x - 5, ay: -2.2, ox: -1.0, oy: 1.5, H: 9.6, yaw: 8, pitch: 5 },
+      { t: ev.drop - 0.2, k: 1, ax: 0, ay: -3, ox: -0.8, oy: -0.6, H: 11.4, yaw: -4, pitch: 4 },
+      { t: ev.catch + 0.1, k: 1, ax: W.x - 5, ay: W.y, ox: 2.6, oy: -0.8, H: 12, yaw: -8, pitch: 3 },
+      { t: ev.wheel, k: 0, ax: W.x - 2.2, ay: W.y - 0.2, ox: 0, oy: 0, H: 11, yaw: -7, pitch: 5 },
+      { t: ev.exit, k: 0, ax: W.x - 1.0, ay: W.y - 0.5, ox: 0, oy: 0, H: 11, yaw: 4, pitch: 5 },
+      { t: ev.fork + 0.2, k: 0.9, ax: P.fork.x, ay: P.fork.y, ox: 0.2, oy: 0.2, H: 10.5, yaw: 8, pitch: 4 },
+      { t: ev.catch2, k: 0.7, ax: D.S.x - 2, ay: D.S.y, ox: -1.5, oy: -0.6, H: 12, yaw: 6, pitch: 4 },
+      { t: ev.sort + 0.5, k: 0, ax: D.bins[1] - 1.6, ay: D.S.y - 0.35, ox: 0, oy: 0, H: 11.6, yaw: 6, pitch: 6 },
+      { t: ev.home, k: 0, ax: D.bins[2] + 1.0, ay: D.S.y - 0.9, ox: 0, oy: 0, H: 11, yaw: -4, pitch: 7 },
+      { t: P.T, k: 0, ax: D.bins[2] + 1.0, ay: D.S.y - 0.95, ox: 0, oy: 0, H: 10.8, yaw: -6, pitch: 7 },
+    ];
+  },
+};
+export const TALL = {
+  key: 'tall',
+  E: 4.35,
+  mix: 0.17,
+  ali: 0.42,
+  row2: -4.2,
+  aliX: 0,
+  depth: 1.3,
+  track: 0.1,
+  hop: 1.5,
+  funnelDx: 2.95,
+  lead: 1.8,
+  drop: 14.2,
+  entry: 8.6,
+  drop2T: 0.7,
+  pipeY: 5.1,
+  baseAspect: 0.462,
+  scroll: 12,
+  heroGears: (P, m) => [{ n: 13, x: 4.3, y: P.Ry - 3.4, mat: m.pink, z: -2.4 }],
+  keys: (P) => {
+    const { ev, W, D, F } = P,
+      c = { k: 0, ox: 0, oy: 0 };
+    return [
+      { t: 0, ...c, ax: 0, ay: -2.5, H: 19.6, yaw: -5, pitch: 3 },
+      { t: ev.i, ...c, ax: 0.3, ay: -2.5, H: 19.2, yaw: -3, pitch: 3 },
+      { t: ev.funnel + 0.4, ...c, ax: F.x - 1.4, ay: -2.2, H: 18.5, yaw: 6, pitch: 9 },
+      { t: ev.bend + 0.7, k: 1, ax: 0, ay: -2.6, ox: -0.6, oy: 0.6, H: 17.5, yaw: 6, pitch: 4 },
+      { t: ev.drop - 0.2, k: 1, ax: 0, ay: -3, ox: -2.0, oy: -3.2, H: 18.8, yaw: -4, pitch: 3 },
+      { t: ev.catch + 0.1, k: 1, ax: W.x - 5, ay: W.y, ox: -1.2, oy: -3.4, H: 20, yaw: -7, pitch: 2 },
+      { t: ev.wheel, k: 0, ax: W.x - 0.1, ay: W.y - 2.6, ox: 0, oy: 0, H: 19.5, yaw: -6, pitch: 4 },
+      { t: ev.exit, k: 0, ax: W.x + 0.4, ay: W.y - 2.8, ox: 0, oy: 0, H: 19.5, yaw: 3, pitch: 4 },
+      { t: ev.fork + 0.2, k: 0.9, ax: P.fork.x, ay: P.fork.y, ox: 0.2, oy: -1, H: 19, yaw: 6, pitch: 3 },
+      { t: ev.catch2, k: 0.8, ax: D.S.x - 2, ay: D.S.y, ox: -0.8, oy: -1.2, H: 20, yaw: 5, pitch: 3 },
+      { t: ev.sort + 0.5, k: 0.8, ax: D.bins[1], ay: D.S.y - 5.3, ox: -0.8, oy: -5.7, H: 20, yaw: 5, pitch: 5 },
+      { t: ev.home, k: 0, ax: D.bins[2] + 0.3, ay: D.S.y - 6.3, ox: 0, oy: 0, H: 19.6, yaw: -4, pitch: 6 },
+      { t: P.T, k: 0, ax: D.bins[2] + 0.3, ay: D.S.y - 6.3, ox: 0, oy: 0, H: 19.4, yaw: -6, pitch: 6 },
+    ];
+  },
+};
+export const pace = (P) => {
+  const e = P.ev;
+  return [
+    { t: 0, w: 1.3 },
+    { t: e.i, w: 1.2 },
+    { t: e.funnel, w: 1 },
+    { t: e.bend, w: 1.15 },
+    { t: e.drop - 0.3, w: 1.15 },
+    { t: e.catch, w: 1.45 },
+    { t: e.wheel - 0.3, w: 1.5 },
+    { t: e.wheel + 0.5, w: 1.9 },
+    { t: e.exit + 0.2, w: 1.5 },
+    { t: e.drop2, w: 1.3 },
+    { t: e.catch2, w: 1.35 },
+    { t: e.sort + 0.6, w: 1.4 },
+    { t: e.home, w: 1.4 },
+    { t: P.T, w: 0.9 },
+  ];
+};
