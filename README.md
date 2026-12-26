@@ -118,7 +118,9 @@ Measured on 26 December 2026 with `npm run perf -- 8 1`: the page scrolled down 
 | 1440 x 900 | 1,052 | 16.7 ms | 17.0 ms | 0 |
 | 390 x 844 | 1,055 | 16.7 ms | 17.1 ms | 0 |
 
-That is a steady 60 frames a second, **on a desktop with an AMD RX 9070 XT at 60 Hz**. It is a strong graphics card, so read this as "nothing stutters", not as "fast everywhere". The phone row is a phone-sized window on the same desktop.
+That is a steady 60 frames a second, **on a desktop with an AMD RX 9070 XT at 60 Hz**. It is a strong graphics card, so this does not show how it runs on weaker machines. The phone row is a phone-sized window on the same desktop.
+
+Those runs used a pixel ratio of 1. A second pair asked for a ratio of 2, which the page caps at 1.75. The desktop size had one 33.4 ms gap in 1,051 frames, and the phone size had none over 20 ms.
 
 Not tested yet: ordinary laptops, real phones, Safari and Firefox.
 
