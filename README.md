@@ -144,4 +144,6 @@ Not tested yet: ordinary laptops, real phones, Safari and Firefox.
 - [Hanken Grotesk](https://github.com/marcologous/hanken-grotesk) by The Hanken Grotesk Project Authors, [SIL Open Font License 1.1](public/fonts/OFL-HankenGrotesk.txt).
 - Built with [Vite](https://vite.dev), checked with [Playwright](https://playwright.dev).
 
-A project by Moiz Ali. No licence has been chosen for the code yet. The fonts keep their own licences.
+## Licence
+
+The code is under the [MIT licence](LICENSE), by Moiz Ali. The fonts keep their own licences, linked above.
